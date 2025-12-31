@@ -1,0 +1,9 @@
+.idea/
+.vs/
+Castle_Defense/
+lib/
+x64/
+
+Castle_Defense.vcxproj
+Castle_Defense.vcxproj.filters
+Castle_Defense.vcxproj.user
