@@ -242,6 +242,10 @@
 //enemyUpgrade eUp;
 //
 //
+// 
+// 
+// 
+// 
 ////  프로토타입
 //Monster monsterType[] = { //(수정코드) range 공격사거리 detectRange 어그로 사거리 splashrange 스플래시 범위
 //	// --- 몬스터 (200~ ---
